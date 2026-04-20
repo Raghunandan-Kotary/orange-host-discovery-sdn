@@ -1,0 +1,33 @@
+PING 10.0.0.1 (10.0.0.1) 56(84) bytes of data.
+64 bytes from 10.0.0.1: icmp_seq=1 ttl=64 time=6.83 ms
+64 bytes from 10.0.0.1: icmp_seq=2 ttl=64 time=1.03 ms
+64 bytes from 10.0.0.1: icmp_seq=3 ttl=64 time=0.100 ms
+
+--- 10.0.0.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2184ms
+rtt min/avg/max/mdev = 0.100/2.651/6.828/2.977 ms
+
+
+iperf server: h1 (10.0.0.1)
+iperf client: h3 (10.0.0.3)
+
+SERVER OUTPUT
+------------------------------------------------------------
+Server listening on TCP port 5002
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.1 port 5002 connected with 10.0.0.3 port 47942 (icwnd/mss/irtt=14/1448/3596)
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-3.0006 sec  19.2 GBytes  55.0 Gbits/sec
+
+CLIENT OUTPUT
+------------------------------------------------------------
+Client connecting to 10.0.0.1, TCP port 5002
+TCP window size: 85.3 KByte (default)
+------------------------------------------------------------
+[  1] local 10.0.0.3 port 47942 connected with 10.0.0.1 port 5002 (icwnd/mss/irtt=14/1448/6041)
+[ ID] Interval       Transfer     Bandwidth
+[  1] 0.0000-1.0000 sec  6.45 GBytes  55.4 Gbits/sec
+[  1] 1.0000-2.0000 sec  6.18 GBytes  53.1 Gbits/sec
+[  1] 2.0000-3.0000 sec  6.57 GBytes  56.5 Gbits/sec
+[  1] 0.0000-3.0008 sec  19.2 GBytes  55.0 Gbits/sec

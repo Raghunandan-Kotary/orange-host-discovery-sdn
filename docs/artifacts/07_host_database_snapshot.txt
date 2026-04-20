@@ -1,0 +1,5 @@
+INFO:.mnt.c.Users.mukul.OneDrive.文件.orange-host-discovery-sdn.controller.host_discovery_pox:Host database is empty.
+INFO:.mnt.c.Users.mukul.OneDrive.文件.orange-host-discovery-sdn.controller.host_discovery_pox:========== HOST DATABASE SNAPSHOT (0 hosts) ==========
+INFO:.mnt.c.Users.mukul.OneDrive.文件.orange-host-discovery-sdn.controller.host_discovery_pox:Host database is empty.
+INFO:.mnt.c.Users.mukul.OneDrive.文件.orange-host-discovery-sdn.controller.host_discovery_pox:========== HOST DATABASE SNAPSHOT (0 hosts) ==========
+INFO:.mnt.c.Users.mukul.OneDrive.文件.orange-host-discovery-sdn.controller.host_discovery_pox:Host database is empty.
